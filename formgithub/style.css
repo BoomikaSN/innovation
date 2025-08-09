@@ -1,0 +1,28 @@
+        .box {
+            background-color: whitesmoke;
+             width: 300px;
+         padding: 20px;
+            margin-top: 100px;
+              border: 2px solid gray;       
+         border-radius: 20px; }
+        .box input {
+            width: 90%;
+            height: 30px;
+            margin-top: 10px;
+         border-radius: 10px;
+               border: 1px  solid gray;
+            padding-left:   8px;
+        }
+        .box button {
+            margin-top: 20px;
+               padding: 8px   20px;
+            border-radius:   10px;
+            border:  1px solid blue;
+            background-color:  white;
+            color: rgb(0, 85, 255);
+        }
+        .box p {
+            font-size: 18px;
+               text-align: left;
+            margin:   10px 0 0;
+        }
